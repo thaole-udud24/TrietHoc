@@ -1,0 +1,327 @@
+Q001 I the ky viii den the ky vi
+Q002 I truy tim ban chat
+Q003 I dar.?sana|le phai
+Q004 I yeu men su thong thai
+Q005 I he thong tri thuc ly luan chung nhat
+Q007 I rut ra duoc cai chung
+Q008 I tang lop lao dong tri oc
+Q009 I khoa hoc cua moi khoa hoc
+Q010 I no le cua than hoc
+Q011 I the gioi quan
+Q012 I niem tin
+Q013 I hat nhan
+Q014 I huyen thoai
+Q015 I niem tin ton giao|long tin
+Q016 I-II van de co ban lon cua moi triet hoc
+Q017 I cai nao co truoc
+Q018 I kha nang nhan thuc
+Q019 I hai truong phai
+Q020 I duy vat chat phac
+Q022 I dong nhat vat chat
+Q023 I may moc
+Q024 I duy tam chu quan
+Q025 I tuyet doi hoa
+Q026 I lao dong tri oc
+Q027 I nhat nguyen
+Q028 I nhi nguyen
+Q029 I-II hai phuong phap
+Q030 I-II co lap
+Q031 I-II vua la
+Q032 I-II ly luan ve phuong phap|phuong phap luan
+Q033 I-IV phuong phap luan chung nhat
+Q035 III dinh luat bao toan va chuyen hoa nang luong
+Q036 I duy tam khach quan
+Q037 I ton giao
+Q038 III duy vat sieu hinh|triet de
+Q039 I kha nang nhan thuc
+Q040 II-VI y niem
+Q041 II duy danh
+Q042 I hat nhan
+Q044 I nhi nguyen
+Q045 III-IV khoa hoc cu the
+Q046 III chu nghia duy vat lich su
+Q047 II-III phoiobac
+Q048 III chu nghia de quoc
+Q049 III-IV thuc tien
+Q050 I nguon goc nhan thuc va nguon goc xa hoi
+Q051 I-II dau tranh cua cac mat doi lap
+Q052 II-III khong triet de|duy tam ve lich su|duy tam
+Q053 III-IV phuong phap luan
+Q054 III ke thua
+Q055 I kha nang nhan thuc
+Q056 III-IV doi moi
+Q058 III cai tao the gioi
+Q060 I-II cay
+Q062 II duoc cam biet
+Q063 II toi suy nghi
+Q064 III hat nhan hop ly
+Q065 I-IV chu nghia chu quan|chu quan
+Q067 III tuyen ngon cua dang cong san
+Q068 II tam hai lan
+Q069 III chu nghia duy vat va chu nghia kinh nghiem phe phan
+Q070 II tam bang sach|to giay trang
+Q071 II heghen
+Q072 II tri thuc la suc manh
+Q073 I-III khoa hoc cua .?moi khoa hoc
+Q075 I-II bat kha tri|khong the biet
+Q076 II democrit
+Q078 II cuoc cach mang tren troi
+Q079 III bo tu ban|tu ban
+Q081 I huyen thoai
+Q082 I-II phep bien chung duy tam
+Q083 III 1844 den nam 1848
+Q085 II vai tro cua dan|so menh|thien menh
+Q086 I-II me tin|duy vat
+Q087 II-V thang thien|so menh|menh troi
+Q088 I-VI phien dien
+Q089 I niem tin
+Q090 I-VI co lap|quan diem toan dien
+Q091 III-IV phuong phap luan
+Q092 III-V bien mat
+Q093 V-IX ton trong
+Q094 I khong the biet|kha nang nhan thuc
+Q095 I no le cua than hoc
+Q096 III tat yeu
+Q097 I hai truong phai
+Q098 III hat nhan hop ly
+Q099 III-IV the gioi quan
+Q100 III-IV cai tao
+Q101 V pham tru triet hoc dung de chi thuc tai khach quan
+Q102 V thuoc tinh
+Q103 V vo han, vo tan
+Q104 V phuong thuc ton tai|van dong
+Q105 V dung im
+Q106 V tuyet doi
+Q107 V 5 hinh thuc
+Q108 V ba chieu|chieu
+Q109 V nguon goc tu nhien
+Q110 V nguon goc xa hoi|nguon goc truc tiep
+Q111 V hinh anh chu quan
+Q112 V cac yeu to hop thanh
+Q113 V tiem thuc
+Q114 V dong vat
+Q116 VI-VIII hai nguyen ly
+Q117 VI moi lien he
+Q118 VI da dang
+Q120 VI phat trien
+Q121 VI-VIII van dong
+Q123 VII don nhat
+Q124 VII nguyen co
+Q125 VII ngau nhien
+Q126 VIII chat la
+Q127 VIII gioi han
+Q128 VIII cac mat doi lap
+Q129 VIII tam thoi
+Q130 VIII tinh ke thua
+Q132 IX thuc tien la
+Q133 IX thuc nghiem khoa hoc
+Q134 IX nhan thuc ly tinh
+Q135 IX chan ly la nhung tri thuc phu hop
+Q136 IX chan ly tuong doi
+Q137 IX tinh cu the
+Q138 IX bieu tuong
+Q139 IX suy ly|suy luan
+Q140 IX bieu tuong
+Q141 V rong
+Q142 V hinh thuc van dong
+Q143 V tac dong tro lai
+Q144 VII cai chung chi ton tai trong cai rieng
+Q145 VII noi dung quyet dinh
+Q146 VI-VIII khuynh huong
+Q147 IX tieu chuan de kiem tra chan ly
+Q149 V dung im
+Q150 V dang vat chat
+Q151 VI trong tam|chu yeu|quan diem toan dien
+Q152 VII nguyen nhan
+Q153 VIII chat moi
+Q154 VIII tuyet doi
+Q155 VIII xoay oc
+Q156 IX sai lam|thuc tien
+Q158 V thong nhat o tinh vat chat
+Q159 V he thong tin hieu vat chat
+Q161 IX truc quan sinh dong
+Q163 IX chan ly (la )?cu the|tinh cu the
+Q164 V nang dong chu quan|tinh nang dong
+Q166 V angghen da phan chia
+Q167 VIII dinh nghia van tat phep bien chung
+Q171 VIII non nong
+Q172 VIII huu khuynh
+Q173 VIII ke thua
+Q174 VII ngau nhien
+Q175 VII hinh thuc
+Q176 IX tieu chuan de kiem tra chan ly
+Q177 VII xuyen tac ban chat
+Q178 V-VI khach quan
+Q180 IX ly luan.{0,30}thuc tien|thuc tien
+Q181 VIII diem nut
+Q182 VII cai chung
+Q183 VII kha nang
+Q185 V phan anh
+Q189 VIII tich luy
+Q190 VIII cai moi
+Q191 VII noi dung
+Q192 IX thuc tien
+Q194 V-IX nhan thuc duoc
+Q196 V-VI lich su.{0,5}cu the
+Q197 VIII quy luat
+Q198 IX tu truc quan sinh dong|truc quan sinh dong
+Q199 IX giao dieu
+Q200 V-VII quy luat khach quan
+Q202 X san xuat ra ban than con nguoi
+Q203 X co so
+Q204 X phuong thuc san xuat
+Q205 X luc luong san xuat va quan he san xuat
+Q206 X nguoi lao dong
+Q207 X doi tuong lao dong
+Q208 X hang dau|nguoi lao dong
+Q209 X dong nhat
+Q210 X luc luong san xuat truc tiep
+Q211 X quan he san xuat
+Q212 X phan phoi
+Q213 X quan he so huu
+Q214 X co ban nhat
+Q215 X giua nguoi voi nguoi
+Q216 X quyet dinh
+Q217 X gia tao
+Q218 X co so ha tang
+Q219 X tan du
+Q220 X thong tri
+Q221 X kien truc thuong tang
+Q222 X nha nuoc
+Q223 X co cau kinh te
+Q224 X tac dong tro lai
+Q225 X thuong tang
+Q226 X hinh thai kinh te
+Q227 X luc luong san xuat
+Q228 X tieu chuan
+Q230 X lich su.{0,5}tu nhien
+Q237 V sang tao ra ca ban than con nguoi
+Q238 X cai co so hien thuc
+Q239 X gia tao|phu hop
+Q240 X phu hop
+Q241 X nguoi lao dong
+Q242 X kien truc thuong tang
+Q243 X bo qua
+Q244 X san xuat vat chat
+Q245 X doi tuong lao dong
+Q246 X bo qua
+Q247 X cong cu lao dong
+Q248 X doi tuong lao dong
+Q249 X tieu chuan phan biet cac thoi dai kinh te
+Q250 X phuong thuc san xuat
+Q252 X doi tuong lao dong
+Q254 X luc luong san xuat
+Q255 X cach mang
+Q256 XI sang kien vi dai
+Q257 XI tu lieu san xuat
+Q258 XI chiem doat
+Q259 XI che do tu huu
+Q260 XI giai cap co ban
+Q261 XI dong luc phat trien cua xa hoi
+Q262 XI dau tranh kinh te
+Q264 XI bo lac
+Q266 XI trieu tien
+Q267 XI dan toc
+Q268 XII khong the dieu hoa
+Q269 XII thong tri ve mat kinh te|giai cap thong tri
+Q270 XII lanh tho
+Q271 XII huyet thong
+Q272 XII khong con nguyen nghia
+Q273 XII van de co ban cua moi cuoc cach mang
+Q274 XII cai cach xa hoi
+Q275 XII dao chinh
+Q276 XII luc luong san xuat
+Q278 XII ba do
+Q282 XII nha nuoc va cach mang
+Q283 III nguon goc cua gia dinh
+Q284 XII nha nuoc
+Q285 XII nhan to chu quan
+Q286 XII thoi co
+Q287 XII chuc nang xa hoi
+Q288 XI dau tranh kinh te
+Q289 XII thong tri|giai cap
+Q290 XI loi ich
+Q291 XI-XII cach mang
+Q294 XII nha nuoc tu san
+Q295 XI dan toc
+Q297 XI giai cap
+Q300 X khong tach roi nhau
+Q301 XIII sinh hoat vat chat
+Q302 XIII mat do dan so
+Q303 XIII yeu to co ban nhat
+Q304 XIII mat tinh than
+Q305 XIII y thuc xa hoi thong thuong
+Q306 XIII he tu tuong
+Q307 XIII giai cap thong tri
+Q308 XIII tinh doc lap tuong doi
+Q310 XIII lac hau
+Q311 XIII vuot truoc
+Q312 XIII tinh chat ke thua|tinh ke thua
+Q313 XIII ton giao
+Q314 XIII vuot truoc
+Q315 XIV mat sinh vat voi mat xa hoi
+Q316 XIV xa hoi
+Q317 XIV tong hoa
+Q318 XIV truu tuong
+Q319 XIV san pham cua lich su
+Q322 XIV giai phong
+Q323 XIV chu the sang tao chan chinh
+Q324 XIV ba noi dung
+Q326 XIV sung bai ca nhan
+Q331 XIV than the vo co
+Q334 II cho thuyen
+Q335 XIII lac hau
+Q336 XIII tac dung tich cuc
+Q338 XIV quan he xa hoi
+Q339 XIV quan chung
+Q340 XIV quan he xa hoi
+Q341 XIII tap quan
+Q342 XIV quan chung
+Q345 XIII ton tai xa hoi quyet dinh
+Q346 XIV con nguoi
+Q348 XIII ke thua
+M001 I the gioi quan
+M002 I-II phuc hop|duy tam chu quan
+M003 I duy tam khach quan
+M004 I kha nang nhan thuc
+M005 I-VI sieu hinh
+M006 III triet de
+M007 V thuc tai khach quan
+M008 V dung im
+M009 V nguon goc xa hoi
+M010 V hinh anh chu quan
+M011 V chu quan
+M012 V hoat dong thuc tien
+M013 VI lich su.{0,5}cu the
+M014 VIII diem nut
+M015 VIII lap lai
+M016 VIII mau thuan
+M017 VII khong sinh ra ket qua
+M018 VII ban chat
+M019 IX tieu chuan
+M020 IX chan ly tuong doi
+M021 X phuong thuc san xuat
+M022 X gia tao
+M023 X quan he so huu
+M025 X-XIII doc lap tuong doi|thuong tang
+M026 XI tu lieu san xuat
+M027 XI mau thuan
+M028 XII dao chinh
+M030 XII chuc nang xa hoi
+M031 XIII tam ly xa hoi
+M032 XIII khong thoat ly
+M033 XIV quan he xa hoi
+M035 X nguoi lao dong
+M036 X san xuat vat chat
+M037 X bo qua
+Q021 I lay gioi tu nhien
+Q034 III khong tuong phap
+Q043 I-IV quy luat chung nhat
+Q061 I-IV quy luat chung nhat
+Q077 III su thong nhat cua cac mat doi lap
+Q131 VIII cham dut hoan toan su van dong
+Q188 V vat chat la nguon goc cua y thuc
+Q201 X san xuat la hoat dong dac trung
+Q229 X chiem huu no le.{0,120}phong kien
+Q292 XI qua do
+Q325 XIV lanh tu co nhiem vu|vai tro cua lanh tu
